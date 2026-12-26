@@ -1,14 +1,14 @@
 {
   "version": "1.3.0",
-  "build": 6565,
-  "android_build": 8565,
-  "tag": "v1.3.0-build6565",
-  "date": "2026-12-23T22:47:46Z",
-  "apk_filename": "BaccaSongBook-v1.3.0-build6565.apk",
-  "deb_filename": "bacca-songbook_1.3.0-build6565_amd64.deb",
-  "exe_filename": "BaccaSongBook-1.3.0-build6565-Setup.exe",
-  "apk_sha256": "0e7071492e5308d3150fdb7098796b72bcf40020a05915ad5d0d656ae1293763",
-  "deb_sha256": "1b1971eb2b9369ca707e93287e0ee8dfbd5945ec8957e17a701aeae36071c145",
-  "exe_sha256": "317238cba89161b18ac7eac4a0e0e50e6db24c954e7db85f47909f6ddcb0d550",
-  "release_notes": "Usunięto stare błędy i wprowadzono nowe błędy. Build 6565. Ludzie mają nie wiedze, ale poglądy..."
+  "build": 6566,
+  "android_build": 8566,
+  "tag": "v1.3.0-build6566",
+  "date": "2026-12-26T13:30:11Z",
+  "apk_filename": "BaccaSongBook-v1.3.0-build6566.apk",
+  "deb_filename": "bacca-songbook_1.3.0-build6566_amd64.deb",
+  "exe_filename": "BaccaSongBook-1.3.0-build6566-Setup.exe",
+  "apk_sha256": "eb69690729923a83cfdde9fa3e15736e1879a311abf63769ec8c93839ecfbf97",
+  "deb_sha256": "9d62d062f00eb976aecaa8ed4052005cecfc74d6cb59b60af250bad3ff90c45e",
+  "exe_sha256": "341bf3fa4bb495fb1c112ffece9cab88d803cb79fd1538379b8ec4b926251090",
+  "release_notes": "Usunięto stare błędy i wprowadzono nowe błędy. Build 6566. Ludzie mają nie wiedze, ale poglądy..."
 }
